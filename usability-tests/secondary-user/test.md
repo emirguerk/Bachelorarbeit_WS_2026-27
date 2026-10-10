@@ -1,9 +1,9 @@
-## Pre-Test Usability-Testplan Sekundäre Benutzer
+## Usability-Testplan Sekundäre Benutzer
 
-**Zeitplan:** 05.10.2026 - 11.10.2026 <br>
-**Ziel:** Überprüfung des Testdesigns und der Aufgaben <br>
+**Zeitplan:** 12.10.2026 - 18.10.2026 <br>
+**Ziel:** Evalution starten <br>
 **Benutzergruppe:** Sekundäre Benutzer <br>
-**Anzahl an Personen:** 1 <br>
+**Anzahl an Personen:** 3 <br>
 
 ### Repository Entwicklung
 
@@ -11,6 +11,7 @@
 
 **Aufgabenbeschreibung:** <br>
 Öffne das GitHub-Repository [https://github.com/emirguerk/Praxisprojekt_SO_2026](https://github.com/emirguerk/Praxisprojekt_SO_2026), klone es auf deinen lokalen Rechner und öffne das Projekt in deiner bevorzugten Entwicklungsumgebung.
+Auf dem Branch: [Usability-Test](https://github.com/emirguerk/Praxisprojekt_SO_2026/tree/Usability-Test) wird der Test fortgeführt. Bitte wechsel auf diesen Branch.
 
 **Erwartetes Ergebnis:** <br>
 Das Repository ist lokal vorhanden und fehlerfrei im Code-Editor geöffnet.
@@ -33,8 +34,6 @@ Das Add-in läuft lokal, wird fehlerfrei in Word Online geladen und ist sichtbar
 * (1 = sehr schwer ... 5 = sehr einfach)
 
 #### Bug & Fixes
-
-Auf dem Branch: [Usability-Test](https://github.com/emirguerk/Praxisprojekt_SO_2026/tree/Usability-Test) sind Bugs die gefixt werden müssen.
 
 **Aufgabenbeschreibung:** <br>
 In der Benutzeroberfläche des Add-ins wird beim Laden ein Text "Loading" mit Punkten angezeigt (z. B. ., .., ...). Aktuell wächst die Anzahl auf bis zu 6 Punkte an, was visuell zu lang ist. Passe die Logik so an, dass maximal 3 Punkte angezeigt werden.

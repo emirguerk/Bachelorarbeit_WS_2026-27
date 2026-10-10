@@ -1,9 +1,9 @@
-## Pre-Test Usability-Testplan Primäre Benutzer
+## Usability-Testplan Primäre Benutzer
 
-**Zeitplan:** 05.10.2026 - 11.10.2026 <br>
-**Ziel:** Überprüfung des Testdesigns und der Aufgaben <br>
+**Zeitplan:** 12.10.2026 - 18.10.2026 <br>
+**Ziel:** Evalution starten <br>
 **Benutzergruppe:** Primäre Benutzer <br>
-**Anzahl an Personen:** 1 <br>
+**Anzahl an Personen:** 6 <br>
 
 ### Workaround – Excel Online vs Add-in
 
@@ -13,10 +13,10 @@
 
 **Aufgabenbeschreibung:** <br>
 Öffne Excel Online und erstelle ein Balkendiagramm mit folgenden Verkaufsdaten:
-* Q1: 100
-* Q2: 150
-* Q3: 120
-* Q4: 200
+* Q1: 100, 50, 70
+* Q2: 150, 60, 80
+* Q3: 120, 55, 75
+* Q4: 200, 90, 95
 
 **Erwartetes Ergebnis:** <br>
 Ein Balkendiagramm in Excel Online, das die Daten für Q1 bis Q4 korrekt anzeigt. Das Diagramm muss noch nicht in das Word Dokument eingefügt werden.
@@ -25,10 +25,10 @@ Ein Balkendiagramm in Excel Online, das die Daten für Q1 bis Q4 korrekt anzeigt
 
 **Aufgabenbeschreibung:** <br>
 Öffne das Add-in MyCustomCharts in Word Online und erstelle ein neues Balkendiagramm mit folgenden Verkaufsdaten:
-* Q1: 100
-* Q2: 150
-* Q3: 120
-* Q4: 200
+* Q1: 100, 50, 70
+* Q2: 150, 60, 80
+* Q3: 120, 55, 75
+* Q4: 200, 90, 95
 
 **Erwartetes Ergebnis:** <br>
 Im Add-in ist ein Balkendiagramm mit den Werten für Q1 bis Q4 erfolgreich erstellt und sichtbar. Das Diagramm muss noch nicht in das Word Dokument eingefügt werden.
@@ -119,19 +119,17 @@ Das horizontale Balkendiagramm ist erfolgreich im Word Online-Dokument eingefüg
 
 **Aufgabenbeschreibung:** <br>
 Aktualisiere das bestehende Diagramm in Word Online mit folgenden Anpassungen über Excel Online:
-* Passe die Verkaufsdaten an: **Q1 = 120, Q2 = 180, Q3 = 140, Q4 = 220**
 * Ändere den Diagrammtyp von Balkendiagramm zu **Liniendiagramm**
 * Ersetze das alte Balkendiagramm im Word-Dokument durch das aktualisierte Liniendiagramm
 * Achte darauf, dass die zuvor eingestellte Größe und der Alt-Text im Word-Dokument erhalten bleiben.
 
 **Erwartetes Ergebnis:** <br>
-Im Word Online-Dokument wurde das alte Balkendiagramm durch das neue Liniendiagramm mit den geänderten Werten (120, 180, 140, 220) ersetzt. Titel ("Quartalsverkäufe") ist weiterhin vorhanden. Die angepasste Größe und der Alt-Text sind erhalten geblieben.
+Im Word Online-Dokument wurde das alte Balkendiagramm durch das neue Liniendiagramm ersetzt. Titel ("Quartalsverkäufe") ist weiterhin vorhanden. Die angepasste Größe und der Alt-Text sind erhalten geblieben.
 
 #### Add-in:
 
 **Aufgabenbeschreibung:** <br>
 Aktualisiere das bestehende Diagramm im Word Online-Dokument mithilfe des Add-ins wie folgt:
-* Passe die Verkaufsdaten an: **Q1 = 120, Q2 = 180, Q3 = 140, Q4 = 220**
 * Ändere den Diagrammtyp von Balkendiagramm zu **Liniendiagramm**
 * Übernahme die Änderungen, sodass das Diagramm im Word-Dokument aktualisiert wird.
 * Achte darauf, dass die zuvor eingestellte Größe und der Alt-Text im Word-Dokument erhalten bleiben.

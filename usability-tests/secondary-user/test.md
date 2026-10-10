@@ -19,6 +19,8 @@ Das Repository ist lokal vorhanden und fehlerfrei im Code-Editor geöffnet.
 **Klonen:** Wie einfach ließ sich das Repository finden und lokal aufsetzen?
 * (1 = sehr schwer ... 5 = sehr einfach)
 
+---
+
 #### Starten & Debuggen
 
 **Aufgabenbeschreibung:** <br>
@@ -32,6 +34,8 @@ Das Add-in läuft lokal, wird fehlerfrei in Word Online geladen und ist sichtbar
 
 **Sideloading:** Wie einfach ließ sich das Add-in lokal in Word Online laden und starten?
 * (1 = sehr schwer ... 5 = sehr einfach)
+
+---
 
 #### Bug & Fixes
 

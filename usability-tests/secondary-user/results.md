@@ -4,7 +4,7 @@ Link zu den Ergebnissen: [Link](https://forms.cloud.microsoft/Pages/AnalysisPage
 
 | Antworten | Durchschnittliche Zeit |
 | :--- | :---: |
-| 6 | 47:08 min |
+| 6 | 32:38 min |
 
 ### Klonen: Wie einfach ließ sich das Repository finden und lokal aufsetzen? (1 = sehr schwer ... 5 = sehr einfach)
 

@@ -4,6 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Chart Dialog</title>
+    <script src="./dist/guideline.js"></script>
+    <style>
+        strong{
+            font-weight: var(--font-weight-bold);
+        }
+
+        .link{
+            font-weight: var(--font-weight-bold);
+            color: var(--color-black);
+            text-decoration: none;
+            transition: color var(--duration-s);
+
+            &:hover{
+                color: var(--color-active);
+            }
+
+            &:active{
+                color: var(--color-active-darker);
+            }
+        }
+
+        video{
+            margin-bottom: var(--space-md);
+        }
+    </style>
 </head>
 <body>
     <aside>
@@ -20,7 +45,7 @@
                 <li>
                     <strong>Download the Manifest</strong><br>
                     Download the manifest file of the Add-in:
-                    <a href="./manifest/word-online-manifest.xml" target="_blank" download>Download manifest.xml - (right-click → Save as)</a>
+                    <a href="./manifest/word-online-manifest.prod.xml" target="_blank" download>Download manifest.xml - (right-click → Save as)</a>
                 </li>
 
                 <li>
@@ -55,6 +80,10 @@
             </ol>
 
 
+            <br>
+            <strong>Tutorial-Video: </strong>
+            <br>
+            <video src="./assets/videos/tutorial.mp4" controls width="600"></video>
         </section>
         <section id="developing">
             <h1>Developing the Prototyp</h1>
@@ -103,5 +132,4 @@
         </section>
     </main>
 </body>
-    <script src="./dist/guideline.js"></script>
 </html>

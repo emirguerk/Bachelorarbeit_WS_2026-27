@@ -1,4 +1,4 @@
-import { getChartInstance } from "../../shared/state/AppState";
+import { getAppState, getChartInstance } from "../../shared/state/AppState";
 import { IChartData } from "../../shared/types/IChartData";
 import { disableNextButton } from "./footerEvents";
 import { showErrorMessageDialog } from "./messageDialogEvents";
@@ -16,9 +16,12 @@ export function tableEvents(){
 function addTableColumnRowEvent(){
     const { addTableColumnButton } = getTableElements()
 
+    const host = getAppState().host
     const chartInstance = getChartInstance()
     const chartData: IChartData[] = chartInstance.getChartData()
     const rowCount = Math.max(...chartData.map(col => col.tableData.length));
+
+    addTableColumnButton.style.backgroundImage = `url('${host}/assets/icons/table-add-icon.svg')`
 
     addTableColumnButton.addEventListener('click', () => {
         const newChartData :IChartData = {
@@ -35,10 +38,13 @@ function addTableColumnRowEvent(){
 function removeTableColumnEvenet(){
     const { removeTableColumnButtons } = getTableElements()
 
+    const host = getAppState().host
     const chartInstance = getChartInstance()
     const chartData: IChartData[] = chartInstance.getChartData()
 
     removeTableColumnButtons.forEach((removeButton, index) => {
+        (removeButton as HTMLButtonElement).style.backgroundImage = `url('${host}/assets/icons/table-delete-icon.svg')`
+
         removeButton.addEventListener('click', () => {
             const newChartData = chartData.filter((_, dataValueIndex) => dataValueIndex !== index + 1)
 
@@ -51,8 +57,11 @@ function removeTableColumnEvenet(){
 function addTableRowEvent(){
     const { addTableRowButton } = getTableElements()
 
+    const host = getAppState().host
     const chartInstance = getChartInstance()
     const chartData: IChartData[] = chartInstance.getChartData()
+
+    addTableRowButton.style.backgroundImage = `url('${host}/assets/icons/table-add-icon.svg')`
 
     addTableRowButton.addEventListener('click', () => {
         const newChartData = chartData.map((data) : IChartData => {
@@ -71,10 +80,14 @@ function addTableRowEvent(){
 
 function removeTableRowEvent(){
     const { removeTableRowButtons } = getTableElements()
+
+    const host = getAppState().host
     const chartInstance = getChartInstance()
     const chartData: IChartData[] = chartInstance.getChartData()
 
     removeTableRowButtons.forEach((removeButton, index) => {
+        (removeButton as HTMLButtonElement).style.backgroundImage = `url('${host}/assets/icons/table-delete-icon.svg')`
+
         removeButton.addEventListener('click', () => {
             const newChartData = chartData.map((data) : IChartData => {
                 return {

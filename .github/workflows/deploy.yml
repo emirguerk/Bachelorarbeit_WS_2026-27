@@ -35,12 +35,12 @@ jobs:
         run: npx webpack
         env:
           NODE_ENV: production
-          HOST: https://emirguerk.github.io/Praxisprojekt_SO_2026
+          HOST: https://emirguerk.github.io/Bachelorarbeit_WS_2026-27
 
       - name: Upload Artifact for GitHub Pages
         uses: actions/upload-pages-artifact@v3
         with:
-          path: './production'
+          path: './public'
 
   # 2. DEPLOY JOB: Wird nur ausgeführt, wenn 'build' erfolgreich war
   deploy:

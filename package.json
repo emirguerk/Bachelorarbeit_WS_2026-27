@@ -1,0 +1,35 @@
+{
+  "name": "praxisprojekt_so_2026",
+  "version": "1.0.0",
+  "homepage": "https://github.com/emirguerk/Praxisprojekt_SO_2026#readme",
+  "author": "emirhan.guerkan",
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.1.1",
+    "@types/office-js": "^1.0.592",
+    "@types/office-runtime": "^1.0.37",
+    "css-loader": "^7.1.4",
+    "dotenv-webpack": "^9.0.0",
+    "office-addin-dev-certs": "^2.0.7",
+    "style-loader": "^4.0.0",
+    "ts-loader": "^9.6.0",
+    "typescript": "^6.0.3",
+    "webpack": "^5.107.2",
+    "webpack-cli": "^7.0.3"
+  },
+  "dependencies": {
+    "apexcharts": "^5.15.0",
+    "express": "^5.2.1",
+    "js-base64": "^3.8.0",
+    "path": "^0.12.7",
+    "uuid": "^14.0.1"
+  },
+  "scripts": {
+    "clean:build": "if exist public\\dist rmdir public\\dist /s /q && if exist private\\dist rmdir private\\dist /s /q ",
+    "build:server": "npx tsc -p tsconfigs\\tsconfig.server.json",
+    "build:addin:dev": "webpack",
+    "build:addin:prod": "set NODE_ENV=production&& webpack",
+    "build:app": "npm run clean:build && npm run build:server && npm run build:addin:dev",
+    "start:server": "node private/dist/server.js"
+  }
+}

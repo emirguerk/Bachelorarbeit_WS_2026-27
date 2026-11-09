@@ -1,0 +1,15 @@
+import '../../shared/styles/viables.css'
+import '../../shared/styles/reset.css'
+import '../../shared/styles/basic.css'
+import '../../shared/styles/pages/dialog.css'
+import '../../shared/styles/components/button.css'
+import '../../shared/styles/components/statusBar.css'
+import '../../shared/styles/components/headerCommandBar.css'
+import '../../shared/styles/components/content.css'
+import '../../shared/styles/components/table.css'
+import '../../shared/styles/components/chart.css'
+import '../../shared/styles/components/customizeChart.css'
+import '../../shared/styles/components/footerCommandBar.css'
+import '../../shared/styles/components/messageDialog.css'
+
+export function initDialogStyles(){}

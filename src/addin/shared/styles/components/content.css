@@ -1,0 +1,25 @@
+content-view{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+
+    & > *{
+        width: 47%;
+        padding: var(--space-sm);
+        overflow-x: scroll;
+        background-color: var(--color-content-container-background);
+        
+        &::-webkit-scrollbar {
+            height: 8px;
+        }
+
+        &::-webkit-scrollbar-track{
+            border-radius: var(--radius-sm);
+        }
+
+        &::-webkit-scrollbar-thumb {
+            background-color: var(--color-content-container-background);
+            border-radius: var(--radius-sm);
+        }
+    }
+}

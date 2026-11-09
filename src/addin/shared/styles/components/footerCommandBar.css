@@ -1,0 +1,19 @@
+footer-command-bar{
+    padding-bottom: var(--space-md);
+
+    &:has(button:nth-child(2):last-child) {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    &:has(button:nth-child(1):last-child) {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+    }
+
+    .button{
+        max-width: 60px;
+    }
+}

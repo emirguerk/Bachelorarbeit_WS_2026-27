@@ -1,0 +1,39 @@
+customize-chart-view{
+    padding: var(--space-xl);
+
+    div{
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-sm);
+
+        & > label{
+            font-weight: var(--font-weight-bold);
+            padding-left: var(--space-xs);
+        }
+
+        & > textarea,
+        & > input{
+            padding: var(--space-xs);
+        }
+
+        & > textarea{
+            min-width: 100%;
+            max-width: 100%;
+            min-height: 100px;
+            max-height: 100px;
+        }
+
+        & > #radio-container{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            padding: var(--space-sm);
+            border: var(--border-xs) solid var(--color-black);
+        }
+    }
+
+    &>div{
+        gap: var(--space-md);
+    }
+}

@@ -1,0 +1,49 @@
+status-bar{
+    --progress-value: 33.33%;
+    display: inline-block;
+    width: 100%;
+    padding: 0 var(--space-xxl);
+
+    ol{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        gap: var(--space-sm);
+        padding-bottom: var(--space-md);
+        position: relative;
+
+        li{
+            width: 100%;
+            text-align: center;
+
+            &:first-child{
+                font-weight: var(--font-weight-semiBold);
+            }
+        }
+
+        &::before{
+            content: "";
+            box-sizing: border-box;
+            display: inline-block;
+            width: 100%;
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            border: 5px solid var(--color-blue-light);
+            opacity: 40%;
+            border-radius: var(--radius-sm);
+        }
+
+        &::after{
+            content: "";
+            box-sizing: border-box;
+            display: inline-block;
+            width: var(--progress-value);
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            border: 5px solid var(--color-blue);
+            border-radius: var(--radius-sm);
+        }
+    }
+}

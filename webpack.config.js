@@ -65,8 +65,6 @@ module.exports = {
 
   output: {
     filename: "[name].js",
-    path: isProduction
-      ? path.resolve(__dirname, "production/dist")
-      : path.resolve(__dirname, "public/dist")
+    path: path.resolve(__dirname, "public/dist")
   }
 };

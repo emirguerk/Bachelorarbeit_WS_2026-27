@@ -4,6 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Chart Dialog</title>
+    <script src="./dist/help.js"></script>
+    <style>
+        .link{
+            font-weight: var(--font-weight-bold);
+            color: var(--color-black);
+            text-decoration: none;
+            transition: color var(--duration-s);
+
+            &:hover{
+                color: var(--color-active);
+            }
+
+            &:active{
+                color: var(--color-active-darker);
+            }
+        }
+    </style>
 </head>
 <body>
     <aside>
@@ -86,5 +103,4 @@
         </details>
     </main>
 </body>
-    <script src="./dist/help.js"></script>
 </html>

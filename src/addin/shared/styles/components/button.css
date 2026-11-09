@@ -34,7 +34,6 @@
 #add-table-row-button, 
 #add-table-column-button{
     background-color: var(--color-blue-light);
-    background-image: url('/assets/icons/table-add-icon.svg');
     background-repeat: no-repeat;
     background-size: contain;
     background-position: center;
@@ -49,7 +48,6 @@
 .remove-table-row-button,
 .remove-table-column-button{
     background-color: var(--color-red);
-    background-image: url('/assets/icons/table-delete-icon.svg');
     background-repeat: no-repeat;
     background-size: contain;
     background-position: center;
@@ -63,7 +61,6 @@
 
 #zoom-button{
     background-color: var(--color-blue-light);
-    background-image: url('/assets/icons/zoom-in-icon.svg');
     background-repeat: no-repeat;
     background-size: contain;
     background-position: center;

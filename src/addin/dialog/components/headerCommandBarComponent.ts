@@ -40,15 +40,15 @@ class HeaderCommandBarComponent extends HTMLElement {
                         <button class="button primary-button">Chart-type: <span id="chart-type">${currentChartType}</span></button>
                         <ul class="dropdown">
                             <li><button class="change-chart-type button primary-button" data-chart-type="${ChartType.BAR}">
-                                <img src="/assets/icons/bar-white-icon.svg" alt="bar-icon">
+                                <img src="${host}/assets/icons/bar-white-icon.svg" alt="bar-icon">
                                 <span>Bar</span>
                             </button></li>
                             <li><button class="change-chart-type button primary-button" data-chart-type="${ChartType.DONUT}">
-                                <img src="/assets/icons/donut-white-icon.svg" alt="donut-icon">
+                                <img src="${host}/assets/icons/donut-white-icon.svg" alt="donut-icon">
                                 <span>Donut</span>
                             </button></li>
                             <li><button class="change-chart-type button primary-button" data-chart-type="${ChartType.LINE}">
-                                <img src="/assets/icons/line-white-icon.svg" alt="line-icon">
+                                <img src="${host}/assets/icons/line-white-icon.svg" alt="line-icon">
                                 <span>Line</span>
                             </button></li>
                         </ul>

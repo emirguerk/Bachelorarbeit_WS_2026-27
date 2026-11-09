@@ -1,0 +1,56 @@
+header-command-bar{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space-md);
+
+    nav a{
+        color: var(--color-black);
+        font-weight: var(--font-weight-bold);
+        text-decoration: underline;
+
+        &:hover{
+            cursor: pointer;
+            color: var(--color-blue);
+        }
+
+        &:active{
+            cursor: pointer;
+            color: var(--color-blue-dark);
+        }
+    }
+
+    ul > li{
+        position: relative;
+
+        button{
+            &.dropdown-is-active{
+                border-bottom-left-radius: 0;
+                border-bottom-right-radius: 0;
+            }
+        }
+
+        .dropdown{
+            position: absolute;
+            width: 100%;
+            display: none;
+            background-color: var(--color-blue-light);
+            border-bottom-left-radius: var(--radius-xxs);
+            border-bottom-right-radius: var(--radius-xxs);
+            z-index: 1;
+
+            &.dropdown-is-active{
+                display: block;
+            }
+
+            .change-chart-type{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-direction: column;
+                gap: var(--space-xs);
+            }
+        }
+    }
+}

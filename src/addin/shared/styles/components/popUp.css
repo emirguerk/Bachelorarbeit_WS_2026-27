@@ -1,0 +1,14 @@
+.pop-up{
+    display: none;
+    position: absolute;
+    bottom: 10px;
+    padding: var(--space-xs) var(--space-sm);
+    background-color: var(--color-warn);
+    text-wrap: wrap;
+    max-width: 300px;
+    border-radius: var(--radius-xxs);
+
+    &.show-pop-up{
+        display: block;
+    }
+}

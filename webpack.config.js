@@ -8,8 +8,8 @@ module.exports = {
   mode: isProduction ? "production" : "development",
 
   entry: {
-    taskPane: "./src/addin/taskPane.ts",
-    dialog: "./src/addin/dialog.ts",
+    taskPane: "./src/addin/taskPane/taskPane.ts",
+    dialog: "./src/addin/dialog/dialog.ts",
     help: "./src/addin/help.ts",
     guideline: "./src/addin/guideline.ts"
   },
@@ -30,7 +30,19 @@ module.exports = {
         test: /\.css$/,
         use: [
           "style-loader",
-          "css-loader"
+          {
+            loader: "css-loader",
+            options: {
+              url: {
+                filter: (url) => {
+                  if (url.startsWith('/')) {
+                    return false;
+                  }
+                  return true;
+                }
+              }
+            }
+          }
         ]
       }
     ]
@@ -43,10 +55,13 @@ module.exports = {
   plugins: [
     new Dotenv({
       path: process.env.NODE_ENV === "production"
-        ? ".env.production"
-        : ".env.development"
+        ? undefined
+        : ".env.development",
+      systemvars: true
     })
   ],
+
+
 
   output: {
     filename: "[name].js",

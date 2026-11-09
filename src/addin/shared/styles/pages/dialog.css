@@ -1,0 +1,21 @@
+#root{
+    padding: var(--space-sm) var(--space-lg) var(--space-lg) var(--space-lg);
+
+    &:has(> loading-view){
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    main{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+    }
+
+    footer{
+        margin: var(--space-md) 0;
+    }
+}

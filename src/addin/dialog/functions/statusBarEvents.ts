@@ -24,13 +24,13 @@ function addProgressEvent(){
             if(thirdListElement) (thirdListElement as HTMLElement).style.fontWeight = 'var(--font-weight-regular)';
             break
         case WorkflowStep.EDIT_CHART:
-            statusBar.style.setProperty('--progress-value', '66.66%');
+            statusBar.style.setProperty('--progress-value', '0%');
             if(firstListElement) (firstListElement as HTMLElement).style.fontWeight = 'var(--font-weight-semiBold)';
             if(secondListElement) (secondListElement as HTMLElement).style.fontWeight = 'var(--font-weight-semiBold)';
             if(thirdListElement) (thirdListElement as HTMLElement).style.fontWeight = 'var(--font-weight-regular)';
             break
         default:
-            statusBar.style.setProperty('--progress-value', '100%');
+            statusBar.style.setProperty('--progress-value', '0%');
             if(firstListElement) (firstListElement as HTMLElement).style.fontWeight = 'var(--font-weight-semiBold)';
             if(secondListElement) (secondListElement as HTMLElement).style.fontWeight = 'var(--font-weight-semiBold)';
             if(thirdListElement) (thirdListElement as HTMLElement).style.fontWeight = 'var(--font-weight-regular)';

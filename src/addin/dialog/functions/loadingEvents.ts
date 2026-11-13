@@ -40,7 +40,7 @@ export function clearLoadingInterval(){
 function addLoadingView(){
     const { points } = getOfficeDialogHtmlButtons()
     intervalId = setInterval(() => {
-        points.textContent.length === 3 
+        points.textContent.length === 6
           ? points.textContent = '.'      
           : points.textContent += '.'
     }, 500)

@@ -2,7 +2,7 @@
 
 **Evaluation and Further Development of an Add-in for Creating Diagrams in Word Online**
 
-> This repository builds on the prototype developed as part of the [Practical Project (Spring 2026)](https://github.com/emirguerk/Praxisprojekt_SO_2026). An evaluation will be conducted to identify weaknesses and address them during the bachelor.
+> This repository builds on the prototype developed as part of the [Praxisprojekt](https://github.com/emirguerk/Praxisprojekt_SO_2026). An evaluation will be conducted to identify weaknesses and address them during the bachelor.
 
 ---
 

@@ -33,7 +33,7 @@
 
 ### 3. Update Chart Format & Metadata
 
-<img width="917" height="424" alt="Update Chart format workflow" src="https://github.com/user-attachments/assets/e26a1705-9112-4203-a101-91ce33e83c9c" />
+<img width="915" height="424" alt="image" src="https://github.com/user-attachments/assets/fbeecf7b-2d62-44ff-aca1-165c264e0544" />
 
 ---
 

@@ -41,5 +41,7 @@
 For testing or developing the prototyp you can follow the guide line page: [Installation Guideline](https://emirguerk.github.io/Bachelorarbeit_WS_2026-27/guidlines.html)
 
 # Contributers
+
 [Emirhan Gürkan](https://github.com/emirguerk) - Developer
+
 [Christian Noss](https://github.com/cnoss) - Mentor

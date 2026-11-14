@@ -35,8 +35,6 @@
 
 <img width="915" height="424" alt="image" src="https://github.com/user-attachments/assets/fbeecf7b-2d62-44ff-aca1-165c264e0544" />
 
----
-
 # Installation Guideline
 For testing or developing the prototyp you can follow the guide line page: [Installation Guideline](https://emirguerk.github.io/Bachelorarbeit_WS_2026-27/guidlines.html)
 

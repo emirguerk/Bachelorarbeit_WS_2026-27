@@ -28,8 +28,8 @@ Link zu den Ergebnissen: [Link](https://forms.cloud.microsoft/Pages/AnalysisPage
 
 | System | gar nicht hilfreich | wenig hilfreich | neutral | eher hilfreich | sehr hilfreich |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Excel Online** | 1 | 5 | 0 | 0 | 0 |
-| **Add-in** | 0 | 0 | 0 | 4 | 2 |
+| **Excel Online** | 1 | 3 | 0 | 0 | 0 |
+| **Add-in** | 0 | 0 | 0 | 3 | 1 |
 
 ---
 

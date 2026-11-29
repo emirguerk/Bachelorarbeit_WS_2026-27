@@ -220,7 +220,6 @@ export class Chart implements IChart{
 
         const rowCount = Math.max(...this._chartData.map(col => col.tableData.length))
 
-        // 3. Zeilen zu Datenreihen umwandeln
         const series = Array.from({ length: rowCount }).map((_, rowIndex) => {
             return {
                 name: `Datenreihen${rowIndex + 1}`,
